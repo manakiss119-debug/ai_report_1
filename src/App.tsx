@@ -520,7 +520,7 @@ export default function App() {
                 ? 'bg-pink-100 text-pink-600'
                 : 'bg-slate-100 text-slate-700'
             }`}>
-              <Award size={11} className="shrink-0" /> 수도권서부환경본부
+              <Award size={11} className="shrink-0" /> 가상증강현실 응용연구과제
             </div>
           </div>
 
