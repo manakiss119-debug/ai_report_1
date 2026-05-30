@@ -356,7 +356,7 @@ export default function App() {
                 />
               )}
               <h2 className={`text-base font-black tracking-tight mb-1 ${activeTheme.textPrimary}`}>
-                대기오염물질 총량관리 업무 매뉴얼
+                가상증강현실 응용연구 기말과제
               </h2>
               <div className="h-0.5 w-6 bg-brand-blue my-3 rounded-full"></div>
               <p className="text-[10px] font-bold text-brand-blue tracking-widest uppercase">
@@ -520,7 +520,7 @@ export default function App() {
                 ? 'bg-pink-100 text-pink-600'
                 : 'bg-slate-100 text-slate-700'
             }`}>
-              <Award size={11} className="shrink-0" /> 가상증강현실 응용연구과제
+              <Award size={11} className="shrink-0" /> 가상증강현실 기말과제
             </div>
           </div>
 
